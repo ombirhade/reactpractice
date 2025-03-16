@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Gruppo&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gruppo&family=Moderustic:wght@300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+.heading {
+  color: blueviolet;
+}
+
+.navbar {
+  border: 1px solid black;
+}
+
+.navbar img {
+  width: 80px;
+}
+
+.navbar .nav-data {
+  display: flex;
+  justify-content: center;
+}
+
+.main-content{
+  min-height: 50vh;
+}
+
+.search-bar {
+  width: 100%;
+  height: 45px;
+  border-radius: 0;
+  border: 1px solid #000000;
+  padding: 10px;
+  outline: none; /* This will remove the default outline */
+}
+
+.search-bar:focus {
+  border: 1px solid black;
+}
+
+.search-btn {
+  height: 45px;
+  width: 100px;
+  color: #000000;
+  background-color: #fff;
+  margin-left: 10px;
+  border-radius: 0;
+  border-radius: 0;
+  transition: 0.1s ease-in-out;
+  border: 1px solid #000000;
+}
+
+.search-btn:hover {
+  color: #ffffff;
+  background-color: #000000;
+}
+
+.card-img {
+  padding-top: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-img img {
+  width: 90%;
+  padding: 10px 10px;
+  height: 200px;
+}
+
+.card:hover {
+  border: 1px solid black;
+}
+
+.card a {
+  text-decoration: none;
+  color: #000000;
+}
+
+.rating-label{
+  width: 10%;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+  background: rgb(53, 245, 53);
+  position: absolute;
+  color: #000000;
+  padding: 4px;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  float: left;
+  align-items: center;
+  z-index: 1;
+}
+
+.acco-image{
+  width: 100%;
+  height: 100%;
+}
+
+.buy-btn{
+  position: absolute;
+  display: flex;
+  width: 100px;
+}
+
+.accordian-row-body{
+  border-bottom: 1px solid black;
+  margin-bottom: 10px;
+}
+
+.item-in-cart{
+  border-bottom: 1px solid black;
+}
